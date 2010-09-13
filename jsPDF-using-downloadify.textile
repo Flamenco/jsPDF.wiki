@@ -1,9 +1,8 @@
-
-	<script type="text/javascript" src="../libs/base64.js"></script>
-	<script type="text/javascript" src="../libs/sprintf.js"></script>
-	<script type="text/javascript" src="../jspdf.js"></script>
-	<script type="text/javascript" src="../libs/downloadify/js/swfobject.js"></script>
-	<script type="text/javascript" src="../libs/downloadify/js/downloadify.min.js"></script>	
+<script type="text/javascript" src="http://github.com/MrRio/jsPDF/raw/master/libs/base64.js"></script>
+<script type="text/javascript" src="http://github.com/MrRio/jsPDF/raw/master/libs/sprintf.js"></script>
+<script type="text/javascript" src="http://github.com/MrRio/jsPDF/raw/master/jspdf.js"></script>
+<script type="text/javascript" src="http://github.com/MrRio/jsPDF/raw/master/libs/downloadify/js/swfobject.js"></script>
+<script type="text/javascript" src="http://github.com/MrRio/jsPDF/raw/master/libs/downloadify/js/downloadify.min.js"></script>
 
 <p>This is an example of jsPDF using <a href="http://www.downloadify.info/">Downloadify</a>. This works in all major browsers.</p>
 
