@@ -2,8 +2,6 @@
 <script type="text/javascript" src="http://github.com/MrRio/jsPDF/raw/master/libs/sprintf.js"></script>
 <script type="text/javascript" src="http://github.com/MrRio/jsPDF/raw/master/jspdf.js"></script>
 
-<p>See demos of [[jsPDF using downloadify]] to add support for IE.</p>
-
 <p>Examples for using jsPDF with Data URIs below. Go back [[home]].</p>
 
 <h2>Simple Two-page Text Document</h2>
