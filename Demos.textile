@@ -1,11 +1,6 @@
 <script type="text/javascript" src="http://github.com/MrRio/jsPDF/raw/master/libs/base64.js"></script>
 <script type="text/javascript" src="http://github.com/MrRio/jsPDF/raw/master/libs/sprintf.js"></script>
 <script type="text/javascript" src="http://github.com/MrRio/jsPDF/raw/master/jspdf.js"></script>
-</head>
-
-<body>
-
-<h1>jsPDF Demos</h1>
 
 <p>Examples for using jsPDF with Data URIs below. Go <a href="http://jspdf.googlecode.com/">back to project homepage</a>.</p>
 
