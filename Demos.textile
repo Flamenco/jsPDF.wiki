@@ -2,7 +2,7 @@
 <script type="text/javascript" src="http://github.com/MrRio/jsPDF/raw/master/libs/sprintf.js"></script>
 <script type="text/javascript" src="http://github.com/MrRio/jsPDF/raw/master/jspdf.js"></script>
 
-<p>Examples for using jsPDF with Data URIs below. Go <a href="http://jspdf.googlecode.com/">back to project homepage</a>.</p>
+<p>Examples for using jsPDF with Data URIs below. Go back [[home]].</p>
 
 <h2>Simple Two-page Text Document</h2>
 <pre>var doc = new jsPDF();
