@@ -13,4 +13,20 @@ Create an outline (bookmarks).
     pdf.outline.add(node, 'PDF', {pageNumber:2});
     pdf.outline.add(node, 'World', {pageNumber:3});
 
-#Annotation
+#Annotations
+Currently only links to pages and URLs are supported.
+
+    var pdf = new jsPDF('p', 'pt', 'letter');
+    pdf.text(20, 20, 'Hello');
+
+    pdf.addPage();
+    var y = 20;
+    text = "Goto First Page";
+    pdf.textWithLink(text, 20, y, {pageNumber:1});
+    y += pdf.getLineHeight();    
+              
+    text = "Goto External URL";
+    pdf.textWithLink(text, 20, y, {url:'http://www.twelvetone.tv'});
+
+The link method will allow any page area to respond (not just text).
+    pdf.link(20, 20, 50, 30, {pageNumber:1});
