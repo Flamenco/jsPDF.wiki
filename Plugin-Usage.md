@@ -1,3 +1,8 @@
+To use plugins, include them after the jsPDF script.
+
+     <script type="text/javascript" src="jspdf.js"></script>
+     <script type="text/javascript" src="jspdf.plugin.outline.js"></script>
+
 #Outline
 Create a PDF outline (bookmarks).
 
@@ -14,7 +19,7 @@ Create a PDF outline (bookmarks).
     pdf.outline.add(node, 'World', {pageNumber:3});
 
 #Annotations
-Currently only links to pages and URLs are supported.
+Currently only links to pages and external URLs are supported.
 
     var pdf = new jsPDF('p', 'pt', 'letter');
     pdf.text(20, 20, 'Hello');
@@ -28,6 +33,6 @@ Currently only links to pages and URLs are supported.
     text = "Goto External URL";
     pdf.textWithLink(text, 20, y, {url:'http://www.twelvetone.tv'});
 
-The link method will allow any page area to respond (not just text).
+The link method will allow any page area to respond to a click (not just text).
 
     pdf.link(20, 20, 50, 30, {pageNumber:1});
