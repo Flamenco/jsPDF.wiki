@@ -1,5 +1,5 @@
 #Outline
-Create an outline (bookmarks).
+Create a PDF outline (bookmarks).
 
     var pdf = new jsPDF('p', 'pt', 'letter');
     pdf.text(20, 20, 'Hello');
@@ -29,4 +29,5 @@ Currently only links to pages and URLs are supported.
     pdf.textWithLink(text, 20, y, {url:'http://www.twelvetone.tv'});
 
 The link method will allow any page area to respond (not just text).
+
     pdf.link(20, 20, 50, 30, {pageNumber:1});
