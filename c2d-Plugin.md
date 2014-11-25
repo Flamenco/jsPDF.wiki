@@ -1,7 +1,9 @@
 The c2d plugin allows the use of the HTML5 CanvasRenderingContext2D interface to add content to your PDF.
-The current implementation offers addition native methods that are not included in jsPDF including arc, and the ability to save and restore contexts.
+The current implementation offers additional native PDF methods that are not included in jsPDF, including arc(), the ability to save and restore contexts, and incremental path building.
 
 # Usage
+Include the plugin script after the jsPDF script in your HTML file.
+
 The plugin creates a c2d object in the pdf.
 
     var pdf = new jsPDF('p', 'pt', 'letter');
@@ -12,8 +14,10 @@ After obtaining the c2d object, you can use it.
     c2d.setFont("10pt times bold");
     c2d.fillText("Hello PDF", 20, 20);
 
+    c2d.save();
     c2d.setFillStyle('#00ff00');
     c2d.fillRect(20, 20, 50, 50);
+    c2d.restore();
 
 For information on using the c2d methods, see http://www.w3.org/TR/2dcontext/
 
@@ -46,6 +50,4 @@ You can see a live example here: http://htmlpreview.github.io/?https://github.co
 
 # Issues
 * setFillStyle and setStrokeStyle only support #000000 notation.
-* setFont only supports pt size 
-
-    setFont('10pt times normal');
+* setFont only supports pt size (e.g. '10pt times')
