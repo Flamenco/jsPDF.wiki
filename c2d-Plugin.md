@@ -1,5 +1,5 @@
 The c2d plugin allows the use of the HTML5 CanvasRenderingContext2D interface to add content to your PDF.
-The current implementation offers additional native PDF methods that are not included in jsPDF, including arc(), strokeText(), the ability to save and restore contexts, and incremental path building.
+The current implementation offers additional native PDF methods that are not included in jsPDF, including arc(), strokeText(), textBaselines, the ability to save and restore contexts, and incremental path building.
 
 # Usage
 Include the plugin script after the jsPDF script in your HTML file.
