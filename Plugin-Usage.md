@@ -36,3 +36,8 @@ Currently only links to pages and external URLs are supported.
 The link method will allow any page area to respond to a click (not just text).
 
     pdf.link(20, 20, 50, 30, {pageNumber:1});
+
+#c2d
+
+Use the HTML5 Canvas c2d interface to create PDFs
+
