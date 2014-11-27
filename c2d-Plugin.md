@@ -33,8 +33,13 @@ You can see a live example here: http://htmlpreview.github.io/?https://github.co
 * fillRect
 * strokeRect
 * clearRect
+* rect
 * fillText
+* strokeText
 * drawImage
+* setFont
+* setFillStyle
+* setStrokeStyle
 
 ## Path Based
 * moveTo
@@ -43,11 +48,11 @@ You can see a live example here: http://htmlpreview.github.io/?https://github.co
 * stroke
 * fill
 * beginPath
+* endPath
 
 # Unsupported Methods
-* strokeText (fillText is called instead)
-* endPath
 
 # Issues
 * setFillStyle and setStrokeStyle support #000000 color notation and CSS color names.
 * setFont only supports pt size (e.g. '10pt times')
+* clearRect currently calls fillRect with white
