@@ -15,7 +15,7 @@ After obtaining the c2d object, you can use it.
     c2d.fillText("Hello PDF", 20, 20);
 
     c2d.save();
-    c2d.setFillStyle('#00ff00');
+    c2d.setFillStyle('blue');
     c2d.fillRect(20, 20, 50, 50);
     c2d.restore();
 
@@ -56,3 +56,4 @@ You can see a live example here: http://htmlpreview.github.io/?https://github.co
 * setFillStyle and setStrokeStyle support #000000 color notation and CSS color names.
 * setFont only supports pt and px size (e.g. '10pt times')
 * clearRect currently calls fillRect with white
+* fill and stroke paths only work with EITHER lines, rects, or arcs (do not mix in a single path)
