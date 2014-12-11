@@ -18,6 +18,8 @@ Here are some more examples:
 
 http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/demo_showcase.html
 
-http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/demo_lists.html
+http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/demo_showcase.html
+
+http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/demo_tables.html
 
 http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/demo_autobreak.html
