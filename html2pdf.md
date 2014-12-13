@@ -16,6 +16,8 @@ http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/ex
 
 Here are some more examples:
 
+http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/demo_showcase_2.html
+
 http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/demo_showcase.html
 
 http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/demo_showcase.html
