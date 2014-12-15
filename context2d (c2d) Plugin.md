@@ -21,7 +21,7 @@ After obtaining the c2d object, you can use it.
 
 For information on using the c2d methods, see http://www.w3.org/TR/2dcontext/
 
-You can see a live example here: http://htmlpreview.github.io/?https://rawgit.com/Flamenco/jsPDF/html2pdf/test/test_context2d.html
+You can see a live example here: https://rawgit.com/Flamenco/jsPDF/html2pdf/test/test_context2d.html
 
 # Supported Methods
 
