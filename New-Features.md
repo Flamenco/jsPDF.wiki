@@ -2,6 +2,8 @@
 A config file mapping plug dependencies has been added.  
 Require.js can use this configuration to pull in all needed scripts.
   
+https://github.com/Flamenco/jsPDF/blob/master/libs/require/config.js
+
 By using this approach, plugins to not have to define themselves as modules, and host pages can still do things the old way (by manually including scripts).
 
 Refactoring code will now be much easier, as code can be moved out of core and plugins and put in new files.  Only the config file will need to be updated.
