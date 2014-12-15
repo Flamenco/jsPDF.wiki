@@ -19,15 +19,15 @@ Require the config script, then require html2pdf.  This will pull in all needed 
 <script>
 require_baseUrl_override = '../..';
 require(['../../libs/require/config'], function(){
-require(['libs/html2pdf'], function(){
+require(['html2pdf'], function(){
         var pdf = new jsPDF('p', 'pt', 'letter');
         var canvas = pdf.canvas;
         canvas.height = 72 * 11;
         canvas.width= 72 * 8.5;;
         
-        // can also be document.body
         var html = '<html><body>Hello <strong> World</strong></body></html>';
 
+        // 'html' can also be the document.body element
         html2pdf(html, pdf, function(pdf) {        
                 pdf.output('dataurlnewwindow');        
         });
