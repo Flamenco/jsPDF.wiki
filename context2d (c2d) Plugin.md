@@ -1,10 +1,28 @@
-The c2d plugin allows the use of the HTML5 CanvasRenderingContext2D interface to add content to your PDF.
+#Overview 
+The context2d plugin allows the use of the HTML5 CanvasRenderingContext2D interface to add content to your PDF.
 The current implementation offers additional native PDF methods that are not included in jsPDF, including arc(), strokeText(), textBaselines, the ability to save and restore contexts, use of CSS color names, and incremental path building.
 
 # Usage
-Include the plugin script after the jsPDF script in your HTML file.
+Include the plugin script, and dependencies after the jsPDF script in your HTML file.
 
-The plugin creates a c2d object in the pdf.
+Update:  
+
+First Include the require.js script
+```javascript
+<script src='[js-root]/libs/require/require.js'></script>
+```
+
+Next, require the config script, and after that, the plug. This will pull in all needed dependencies, including jspdf.js
+```javascript
+<script>
+require_baseUrl_override = '[js-root]';
+require(['[js-root]/libs/require/config'], function(){
+require(['jspdf.plugin.context2d'], function(){
+     // put your code here
+}); // require plugin
+}); // require config
+```
+The plugin add a c2d object to the PDF.
 
     var pdf = new jsPDF('p', 'pt', 'letter');
     var c2d = pdf.c2d;
