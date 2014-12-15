@@ -54,10 +54,13 @@ see https://github.com/Flamenco/jsPDF/wiki/html2pdf for usage and demos.
 #Annotations - Text
 Popup and FreeText annotations (in addition to link annotations) are now supported at a _basic_ level.
 
+[[Popup and FreeText Annotations | http://rawgit.com/Flamenco/jsPDF/master/test/test_annotation_2.html]]
+
 #Annotations - Link
 Named links are now supported.  Internal and External HTML links will now work in the rendered PDF. (If using html2pdf).
 
-[[Popup and FreeText Annotations | http://rawgit.com/Flamenco/jsPDF/master/test/test_annotation_2.html]]
+(Open With Reader For Links To Work)
+http://rawgit.com/Flamenco/jsPDF/master/examples/html2pdf/showcase_supported_html.html
 
 #Auto-Break
 A beta feature has been added to the context2plugin that allows for:
