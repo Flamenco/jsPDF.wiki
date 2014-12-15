@@ -45,7 +45,7 @@ Common code has been shared between from_html and context2d plugins.
 #html2pdf
 
 This global method harness the power of jsPDF.js and html2canvas.js to create PDF files from HTML text and elements.  
-The bundled html2canvas.js library has been patched to allow page breaks and list bullets.
+The bundled html2canvas.js library has been patched to allow page breaks an bulleted lists.
 
 see https://github.com/Flamenco/jsPDF/wiki/html2pdf for usage and demos.
 
