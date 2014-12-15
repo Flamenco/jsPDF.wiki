@@ -10,20 +10,20 @@ So for my next project (to convert HTML to PDF), I used a project that converts 
 # Examples
 These are the 2 html2canvas examples provided on the html2canvas.js site, converted to use jsPDF.  It needs some work, but it cleanly divides the html rendering and the pdf rendering, using the PDF canvas as an adapter.
 
-http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/pdf.html
+http://rawgit.com/Flamenco/jsPDF/html2pdf/examples/html2pdf/pdf.html
 
-http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/pdf2.html
+http://rawgit.com/Flamenco/jsPDF/html2pdf/examples/html2pdf/pdf2.html
 
 Here are some more examples:
 
-http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/showcase_supported_html.html
+http://rawgit.com/Flamenco/jsPDF/html2pdf/examples/html2pdf/showcase.html
 
-http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/showcase.html
+http://rawgit.com/Flamenco/jsPDF/html2pdf/examples/html2pdf/showcase_supported_html.html
 
-http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/tables.html
+http://rawgit.com/Flamenco/jsPDF/html2pdf/examples/html2pdf/tables.html
 
-http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/lists.html
+http://rawgit.com/Flamenco/jsPDF/html2pdf/examples/html2pdf/lists.html
 
-http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/auto_break.html
+http://rawgit.com/Flamenco/jsPDF/html2pdf/examples/html2pdf/auto_break.html
 
-http://htmlpreview.github.io/?https://github.com/Flamenco/jsPDF/blob/html2pdf/examples/html2pdf/page_break.html
+http://rawgit.com/Flamenco/jsPDF/html2pdf/examples/html2pdf/page_break.html
