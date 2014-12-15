@@ -21,7 +21,7 @@ Use Case will simplify this dependency chain:
                 add-image-plugin
                 png-files-etc
 
-All that is needed now is
+All that is needed now is:
 
     <script src='../libs/require/require.js'></script>
     
