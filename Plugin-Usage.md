@@ -54,8 +54,8 @@ The link method will allow any page area to respond to a click (not just text).
 
     pdf.link(20, 20, 50, 30, {pageNumber:1});
 
-#c2d
+#context2d
 
-Use the HTML5 Canvas c2d interface to create PDFs
-(see cd2 Wiki Page)
+Use the HTML5 Canvas context2d interface to create PDFs
+(see context2s Wiki Page)
 
