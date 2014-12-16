@@ -1,11 +1,9 @@
 # Overview
 I originally needed to convert my native html5 canvas code to PDF.  I implemented a plugin to mimic the canvas and context2d, redirecting all calls to jsPDF.
 
-The nice thing about this approach (versus embedding canvas images in PDF) is that all text is selectable, searchable, scalable, and the files are 1/4 the size.
+The nice thing about this approach (versus embedding canvas images in PDF) is that all text is selectable, searchable, scalable, and the files are 1/4 the size.  As an added byproduct of this, general html5 canvas code can now be used to generate PDF files.
 
-As an added byproduct of this, general html5 canvas code can now be used to generate PDF files.
-
-So for my next project (to convert HTML to PDF), I used a project that converts HTML to Canvas, but fed it the PDF Canvas instead of the HTML5 Canvas.  *It Worked :)*
+So for my next project (to convert HTML to PDF), I used the excellent project [[html2canvas.pdf|https://github.com/Flamenco/html2canvas]] to convert HTML to Canvas, but fed it a PDF Canvas instead of the HTML5 Canvas.  *It Worked :)*
 
 #Usage
 _set paths as needed_
