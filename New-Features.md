@@ -73,4 +73,4 @@ A beta feature has been added to the context2plugin that allows for:
 [[page-break-before | http://rawgit.com/Flamenco/jsPDF/master/examples/html2pdf/page_break.html]]
 
 #Canvas Plugin
-A beta canvas plugin wrapping the context2d plugin has been added.  It's goal is to be a drop-in replacement for current canvas implementations.
+A beta canvas plugin wrapping the context2d plugin has been added.  Its goal is to be a drop-in replacement for current canvas implementations.
