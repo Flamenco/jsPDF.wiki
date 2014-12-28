@@ -69,6 +69,7 @@ You can see a live example here: https://rawgit.com/Flamenco/jsPDF/master/test/t
 * endPath
 
 # Unsupported Methods
+* BezierCurveTo (uses lineTo for now)
 
 # Issues
 * setFillStyle and setStrokeStyle support #000000 color notation, rgb, rgba, and CSS color names.
